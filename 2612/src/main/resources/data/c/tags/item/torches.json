@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:torch",
+    "minecraft:redstone_torch",
+    "minecraft:soul_torch",
+    { "id": "tconstruct:stone_torch", "required": false },
+    { "id": "gravitytorch:gravity_torch", "required": false }
+  ]
+}
