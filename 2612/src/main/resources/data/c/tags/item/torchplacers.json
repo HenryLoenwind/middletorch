@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "torchbandolier:torch_bandolier", "required": false }
+  ]
+}
